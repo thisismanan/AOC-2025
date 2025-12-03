@@ -2,11 +2,35 @@ import Testing
 
 @testable import AdventOfCode
 
-// One off test to validate that basic data load testing works
-struct AdventDayTests {
+// Make a copy of this file for every day to ensure the provided smoke tests
+// pass.
+struct Day01Tests {
+  // Smoke test data provided in the challenge question
+  let testData = """
+    1000
+    2000
+    3000
 
-  @Test func testInitData() async throws {
-    let challenge = Day00()
-    #expect(challenge.data.starts(with: "4514"))
+    4000
+
+    5000
+    6000
+
+    7000
+    8000
+    9000
+
+    10000
+
+    """
+
+  @Test func testPart1() async throws {
+    let challenge = Day00(data: testData)
   }
+
+//  @Test func testPart2() async throws {
+//    let challenge = Day00(data: testData)
+//    #expect(String(describing: challenge.part2()) == "32000")
+//  }
 }
+
